@@ -37,19 +37,45 @@ Diff = A ⊕ B ⊕ Bin
 Borrow out = A'Bin + A'B + BBin
 
 **Truthtable**
+FULL ADDER:
+
+<img width="695" height="415" alt="image" src="https://github.com/user-attachments/assets/c5eaf793-1c1d-4a40-a5ed-f05c15b2c85b" />
+FULL SUBTRACTOR:
+<img width="715" height="431" alt="image" src="https://github.com/user-attachments/assets/e8bdbb4e-1eb7-4ccd-8a67-9bcda4e08232" />
 
 **Procedure**
-
-Write the detailed procedure here
+Type the program in Quartus software
+Compile and run the program
+Generate the RTL schematic and save the logic diagram
+Create nodes for inputs and outputs to generate the timing diagram
+For different inputs combinations generate the timing diagram
 
 **Program:**
 
-/* Program to design a half subtractor and full subtractor circuit and verify its truth table in quartus using Verilog programming. Developed by: RegisterNumber:
+/* Program to design a half subtractor and full subtractor circuit and verify its truth table in quartus using Verilog programming. 
+Developed by: SANJAY R
+RegisterNumber:26009894
 */
+FULL ADDER:
+
+module fa(a,b,cin,sum,carry); input a,b,cin; output sum,carry; assign sum=( (a ^ b)^cin); assign carry= ( (a & b)| ( cin &(a ^ b ))); endmodule
+
+FULL SUBTRACTOR:
+
+module fs(a,b,bin,difference,borrow); input a,b,bin; output difference,borrow; assign difference= ( (a ^ b)^bin); assign borrow= ( ( a & b)| ( bin & ((a ^ b )))); endmodule
 
 **RTL Schematic**
+FULL ADDER:
+<img width="1262" height="599" alt="image" src="https://github.com/user-attachments/assets/9761d365-955b-4de2-85bf-cc3b7e78060a" />
+
+FULL SUBTRACTOR:
+<img width="1273" height="604" alt="image" src="https://github.com/user-attachments/assets/a4e17639-41b6-4b8b-b14f-0bf35bad872d" />
 
 **Output Timing Waveform**
+FULL ADDER:
+<img width="1919" height="1008" alt="image" src="https://github.com/user-attachments/assets/9c0fa3e2-5f3a-481c-b804-5020113218c1" />
+FULL SUBTRACTOR:
+<img width="1919" height="1010" alt="image" src="https://github.com/user-attachments/assets/686ae78c-aab9-4b68-aed7-6b5e42248f2e" />
 
 **Result:**
 
